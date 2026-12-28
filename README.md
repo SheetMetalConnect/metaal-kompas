@@ -140,6 +140,10 @@ Dependency-updates kunnen veilig met patch/minor upgrades worden doorgevoerd; ma
 
 ---
 
-**Auteur:** Luke van Enkhuizen  
-🌐 [vanenkhuizen.com](https://vanenkhuizen.com)  
-📧 info@vanenkhuizen.com
+## Disclaimer
+
+Gedeeld als open-sourcebijdrage onder de [MIT-licentie](LICENSE.txt), zoals het is en zonder enige garantie. Dingen kunnen zonder aankondiging veranderen. Genoemde product- en merknamen zijn van hun eigenaren; vermelding betekent geen samenwerking of goedkeuring. De inhoud is algemeen en bevat geen klantspecifieke informatie.
+
+Neem voor klantspecifieke aanvragen contact op met [Sheet Metal Connect](https://sheetmetalconnect.com/nl/contact).
+
+**Auteur:** Luke van Enkhuizen
